@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TestAppNullComboBox (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "TestAppNullComboBox (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
